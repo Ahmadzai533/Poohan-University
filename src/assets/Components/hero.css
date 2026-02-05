@@ -1,0 +1,13 @@
+.hero {
+  background-image: url(src/assets/web.jpg);
+  height: 80vh;
+
+  background-attachment: scroll;
+
+  background-size: cover;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+  width: 100%;
+
+  /* mix-blend-mode: darken; */
+}
